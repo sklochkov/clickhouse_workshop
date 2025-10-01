@@ -12,6 +12,7 @@ Usage examples:
 
 import argparse
 import datetime as dt
+import os
 import random
 import time
 
@@ -21,7 +22,7 @@ import clickhouse_connect
 CH_HOST = "localhost"
 CH_PORT = 8123  # HTTP
 CH_USER = "default"
-CH_PASSWORD = ""
+CH_PASSWORD = os.getenv("CH_PASSWORD", "")
 CH_DATABASE = "default"
 CH_TABLE = "analytics_raw"
 # -----------------------------------------------------------------------------
